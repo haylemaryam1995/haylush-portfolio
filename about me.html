@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="portofolio.css">  
+    <style>
+        @media screen and (max-width: 768px) {
+            .home {
+                flex-direction: column;
+                align-items: center;
+            }}
+            .home  {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+              width: fit-content;
+              margin: 10px auto;
+               gap: 20px;
+               border-radius: 25px;                          
+            }
+        body{
+             background-color:lab(4.29% -0.18 0.48 / 0.932);
+            background-size: cover;
+        }
+        section {
+            padding: 50px 20px;
+            background-color:none;
+            border-radius: 10px;
+            margin: 20px auto;
+            text-align: left;
+            width:80%;
+            flex-direction: row;
+            color: white;
+            border:solid black;
+        }
+        #about h2, #skills h2, #projects h2, #education h2, #experience h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 3rem;
+            COLOR:white;
+        }
+         #about p, #skills p, #projects p, #education p, #experience p {
+            font-size: 2rem;
+            
+            margin-bottom: 20px;
+         }
+         #skills h3, #projects h3, #education h3, #experience h3 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;}
+            .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #103e6e;}
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        
+            
+                
+           
+    </style> 
+    <title>About Me</title>
+    </head>
+<body >
+      <header>
+        <nav class="navbar">
+            <ul>
+                <li><div class="logo">
+                <img src="images/logo.png" alt="Logo" width="70" height="70" alt="Logo">
+                </div> </li>
+                <li> <h2 class="logo"> Persenal Portfolio</h2>  </li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about me.html">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="contact me.html">Contact Me</a></li>
+            </ul><hr>
+        </nav>
+    </header><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <section id="about" class="section">
+        <h2>About <span>Me</span></h2>
+
+        <p>
+            My name is hailemaryam teklay.<br>
+            I am a software engineering student interested in
+            web development and technology.<br>
+
+            I enjoy learning new skills, solving problems,
+            and developing creative projects.<br>
+
+            My goal is to become a professional web developer.
+        </p>
+    </section>
+
+<section id="skills" class="section">
+        <h2>My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Creating website structures.</p>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Designing and styling websites.</p>
+            </div>
+
+            <div class="skill">
+                <h3>Communication</h3>
+                <p>Effective communication and teamwork.</p>
+            </div>
+
+            <div class="skill">
+                <h3>Problem Solving</h3>
+                <p>Finding solutions to technical problems.</p>
+            </div>
+
+        </div>
+    </section>
+ <section id="projects" class="section">
+        <h2>My <span>Projects</span></h2>
+
+            <div class="project">
+                <img src="images/project2.jpg" alt="Project Two" width="400" height="300">
+
+                <h3>booking Page Design</h3>
+
+                <p>
+                    A simple and attractive booking page design.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Past Projects Highlights</h3>
+                <a href="https://skylighthotelreservationsytem.netlify.app" class="btn" target="_blank"> 1.Hotel Booking Website</a><br>
+                <br>
+                <a href="#home" class="btn" target="_blank">2.Personal Website (this portfolio)</a>
+                <p>
+                    A website pages created using HTML and CSS.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <section id="education" class="section">
+        <h2>My <span>Education</span></h2>
+
+        <div class="education-content">
+
+            <h3> Adigrat University (ADU)/ College of Electrical Engineering and Computing Science</h3>
+
+            <p>Degree: Bachelor of Electrical Engineering and Computing Science</p>
+
+            <p>
+                Currently studying and developing my knowledge
+                in electrical and computing science.
+            </p>
+
+        </div>
+    </section>
+     <section id="experience" class="section">
+        <h2>My <span>Experience</span></h2>
+
+        <div class="experience-content">
+
+            <h3>Web Development Practice</h3>
+
+            <p>Position: Beginner Web Developer</p>
+
+            <p>
+                Practicing website development using HTML and CSS
+                and building small personal projects.
+            </p>
+
+        </div>
+    </section>
+    <br><br>
+     
+      
+
+</body> 
+ <footer>
+        <p>
+            &copy; 2026 Hailemaryam Teklay.
+            All Rights Reserved.
+        </p>
+        </footer>
+</html>
